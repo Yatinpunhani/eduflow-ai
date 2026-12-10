@@ -82,7 +82,7 @@ def ai_generate(prompt, task="general"):
             from google import genai
             client = genai.Client(api_key=api_key)
             response = client.models.generate_content(
-                model=os.getenv("GEMINI_MODEL", "gemini-2.5-flash"),
+                model=os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite"),
                 contents=prompt
             )
             if response.text:
