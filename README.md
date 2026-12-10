@@ -1,2 +1,0 @@
-# EduFlow V3
-Upload app.py, school.html and requirements.txt to the root of your existing GitHub repository. Keep Streamlit Secrets GEMINI_API_KEY configured with a fresh key. Reboot the app. One Gemini call generates a structured fictional scenario; JavaScript animates the scenario automatically. This is playback of an AI-generated plan, not independent live agent calls. No real records are changed. Model defaults to gemini-3.5-flash-lite based on the previous API error recommendation; availability must be tested on your account.
