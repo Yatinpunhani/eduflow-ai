@@ -1,0 +1,2 @@
+# EduFlow Autonomous
+Deploy app.py on Streamlit Community Cloud. Set GEMINI_API_KEY and GEMINI_MODEL to an available model in Secrets. Scheduled classroom activity runs every four seconds while the page is open; it is scripted and does not consume API quota. Government policy execution uses Gemini and the existing transactional engine, pausing the simulation during execution. The app is not a background service. School state is session-local. No real student data. Run python -m unittest test_engine for backend tests.
